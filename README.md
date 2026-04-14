@@ -43,8 +43,3 @@ Me chamo João Vitor Bairral, tenho 20 anos e sou natural de Niterói, RJ. Comec
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" 
 />
-
-<br>
-
-### 👾 Estatísticas
-![Bairral's GitHub stats](https://github-readme-stats.vercel.app/api?username=Bairral11&show_icons=true&theme=tokyonight&include_all_commits=true)
