@@ -17,4 +17,4 @@ Estudante de Sistemas de Informação na UniLaSalle-RJ e Analista Estagiário na
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-bairral-harrison-466224324/) · Inglês fluente
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-bairral-harrison-466224324/) 
